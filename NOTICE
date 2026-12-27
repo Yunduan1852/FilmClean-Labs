@@ -1,0 +1,17 @@
+FilmClean Labs
+Copyright 2026 Yunduan1852
+
+This repository contains original engineering tooling extracted from the
+FilmClean project. It is licensed under the Apache License, Version 2.0.
+
+It does not include FilmClean detection/repair code, model weights, the
+desktop application, the licensing service or release signing keys.
+
+The build script downloads OpenCV 5.0.0 from its upstream release for local
+builds. OpenCV is Copyright its contributors and is distributed under the
+Apache License 2.0; its build includes other third-party components with
+their own licenses. See the OpenCV source tree for the complete notices.
+
+Test and optional runtime dependencies used from PyPI (for example NumPy,
+Pillow and OpenCV) remain under their respective licenses and are not
+vendored in this repository.

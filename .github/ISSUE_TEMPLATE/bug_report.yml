@@ -1,0 +1,51 @@
+name: Bug report
+description: Report a problem reproducible with FilmClean Labs tools
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please remove private photos, personal LCP profiles, keys, tokens and file paths before posting.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Describe the actual and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Minimal reproduction
+      description: Include commands/Python snippet and, for TIFF issues, the layout/compression/tag values.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / commit
+      placeholder: "main @ 1234abc, or filmclean-labs version"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "macOS 15.5 arm64 / Python 3.14 / OpenCV 5.0.0"
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant traceback or logs
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I removed private photos, keys, tokens and personal data.
+          required: true
+        - label: This is not a security vulnerability (those go through private vulnerability reporting).
+          required: true
